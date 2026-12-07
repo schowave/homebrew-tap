@@ -8,7 +8,8 @@ class Browserdoor < Formula
 
   bottle do
     root_url "https://github.com/schowave/browserdoor/releases/download/v0.8.1"
-    sha256 cellar: :any_skip_relocation, sequoia: "02288649d45281fe7945738f4f8ad175a6531b73b354f34ba686bcd78f11f07b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "b9488f2eeb2bdad20fc5389585fa2de9d4d2755cfc389367b688184e87bb281b"
+    sha256 cellar: :any_skip_relocation, sequoia:       "02288649d45281fe7945738f4f8ad175a6531b73b354f34ba686bcd78f11f07b"
   end
 
   # Only when building from source; bottles need no Xcode.
