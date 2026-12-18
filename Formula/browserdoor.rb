@@ -1,15 +1,15 @@
 class Browserdoor < Formula
   desc "Pick the browser, Zen space, or Chrome or Firefox profile for every link"
   homepage "https://github.com/schowave/browserdoor"
-  url "https://github.com/schowave/browserdoor/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "d0852a37b3aa24c13cb82784a48de811b87576c9896c361463693ed7e4310ffb"
+  url "https://github.com/schowave/browserdoor/archive/refs/tags/v0.10.0.tar.gz"
+  sha256 "b413a6df982ce9285bb8503560ae4e7c2928b19c43f432c3ab69e12cb7a30755"
   license "MIT"
   head "https://github.com/schowave/browserdoor.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/schowave/browserdoor/releases/download/v0.9.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "2080a1b4355443ddf467184c6e36d8ed6578b7b99b54175ae76245ffb7f4fa31"
-    sha256 cellar: :any_skip_relocation, sequoia:       "78435af4cd41271fe9d9d7acebec4635eedd26ae618ed9ff5ddb4210fd710e47"
+    root_url "https://github.com/schowave/browserdoor/releases/download/v0.10.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "59e6e4e95bd4f28fba55bddb75812e36fde7c7cf24385f1bd95cf0befbbbb31f"
+    sha256 cellar: :any_skip_relocation, sequoia:       "59f6482e5ab54593e9357c6b7e066876117f26526beaaccc1b9d8bf6cbf35ecb"
   end
 
   # Only when building from source; bottles need no Xcode.
